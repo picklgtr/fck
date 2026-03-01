@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>fcksht</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="fcksht" />
+<meta property="og:locale" content="en_US" />
+<link rel="canonical" href="https://fckshtfcksht.github.io/fcksht/fortune/" />
+<meta property="og:url" content="https://fckshtfcksht.github.io/fcksht/fortune/" />
+<meta property="og:site_name" content="fcksht" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="fcksht" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","headline":"fcksht","url":"https://fckshtfcksht.github.io/fcksht/fortune/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/fcksht/assets/css/style.css?v=f0a07e7e04901592cdb6cea8e733f9b39ff57735">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/fcksht/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="https://fckshtfcksht.github.io/fcksht/">fcksht</a></h1>
+      
+
+      
+<hr />
+
+<p>layout: base.njk</p>
+
+<p>title: Fortune Teller</p>
+
+<hr />
+
+<p><button onclick="fortune()" style="padding:1rem;font-size:1.2rem;">Get Fortune</button></p>
+
+<p id="result" style="font-size:2rem;margin-top:2rem;"></p>
+
+<script>
+
+const fortunes = [
+
+  "Chaos reigns.",
+
+  "Magic is science, science is magic.",
+  "I do not spin the block, I am the block.",
+
+  "Pspspssspsspspss.",
+
+  "Curiosity killed the machine."
+
+];
+
+function fortune() {
+
+  document.getElementById('result').innerText = fortunes[Math.floor(Math.random()*fortunes.length)];
+
+}
+
+</script>
+
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>
